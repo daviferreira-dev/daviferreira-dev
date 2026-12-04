@@ -36,7 +36,7 @@
 <img src="assets/certificados.svg" width="100%" alt="Certificados: Gemini Academy, AWS Academy Cloud Foundations, Cisco JavaScript Essentials, Introduction to Modern AI, Data Analytics Essentials, Linux Unhatched, Google Load Balancing, CCNA v7, Python, Power BI, Arduino e Pacote Office" />
 
 <!-- ========================= MAPA ========================= -->
-<img src="assets/mapa.svg" width="100%" alt="Mapa da jornada: Robótica STEM, Técnico em ADS no SENAI, Jovem Aprendiz de TI, Analista de Suporte Técnico na SoluCX (atual), System Design e Engenharia de IA" />
+<img src="assets/mapa.svg" width="100%" alt="Mapa da jornada: Robótica STEM, Técnico em ADS no SENAI, Jovem Aprendiz de TI, Estágio na SoluCX, Analista de Suporte Técnico na SoluCX (atual), System Design e Engenharia de IA" />
 
 <!-- ========================= REGISTRO DE AVENTURA ========================= -->
 <!-- Gerado automaticamente todo dia pelo GitHub Actions (stats.py) -->
