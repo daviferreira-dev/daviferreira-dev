@@ -231,7 +231,7 @@ def banner():
              f'{ptext("OLÁ!", 152, 46, 2)}<rect x="210" y="48" width="12" height="10" fill="#fff" class="blink"/></g>')
     # título
     cx = 500
-    b.append(ptext("PLAYER 1 · ESTÁGIO NA SOLUCX", cx, 30, 2, fill="#aaa", anchor="middle"))
+    b.append(ptext("PLAYER 1 · ANALISTA NA SOLUCX", cx, 30, 2, fill="#aaa", anchor="middle"))
     name = "DAVI FERREIRA"
     b.append(ptext(name, cx, 64, 5, anchor="middle", per_char_cls=lambda i: f"ch c{i}"))
     css += [f".c{i}{{animation-delay:{.15 + i * .08:.2f}s}}" for i in range(len(name))]
@@ -299,7 +299,7 @@ def sobre():
         None,
         ("Foram 2 anos como Jovem Aprendiz de TI na cpi | Tegus, com escopo ampliado: suporte técnico, infraestrutura e desenvolvimento de software. Isso me deu uma visão holística que vai da infraestrutura até a experiência final do usuário.", None),
         None,
-        ("Hoje sou Estagiário em Suporte Técnico na SoluCX, no time de Employee Experience, e curso Análise e Desenvolvimento de Sistemas no SENAI São Paulo. Busco oportunidades como Desenvolvedor Júnior para aplicar e expandir minhas habilidades full stack.", None),
+        ("Depois do estágio, fui efetivado como Analista de Suporte Técnico na SoluCX, no time de Employee Experience, e curso Análise e Desenvolvimento de Sistemas no SENAI São Paulo. Sigo evoluindo como desenvolvedor full stack, com foco em automação e IA.", None),
     ]
     lines = []
     for p in paras:
@@ -319,7 +319,7 @@ def sobre():
 # ---------------------------------------------------------------- 4. ficha
 def ficha():
     cells = [("CLASSE", "Desenvolvedor Full Stack"), ("ESPECIALIDADE", "Criador de Produtos Digitais"),
-             ("QUEST ATUAL", "Estagiário em Suporte Técnico · SoluCX"), ("BASE", "Taubaté · SP"),
+             ("QUEST ATUAL", "Analista de Suporte Técnico · SoluCX"), ("BASE", "Taubaté · SP"),
              ("GUILDA", "ADS (Superior) · SENAI SP · até 2027"), ("ORIGEM", "STEM · Robótica (FLL, TBR, OBR)")]
     rows = (len(cells) + 1) // 2
     by = 56 + rows * 60
@@ -577,7 +577,7 @@ def certificados():
 # ---------------------------------------------------------------- 9. mapa da jornada
 def mapa():
     nodes = [("ROBÓTICA", "STEM", "2022-23", "done"), ("TÉCNICO", "ADS", "SENAI · 2024-25", "done"),
-             ("JOVEM", "APRENDIZ", "TI · 2024-26", "done"), ("ESTÁGIO", "SOLUCX", "ATUAL", "now"),
+             ("JOVEM", "APRENDIZ", "TI · 2024-25", "done"), ("ANALISTA", "SOLUCX", "ATUAL", "now"),
              ("SYSTEM", "DESIGN", "", "next"), ("ENGENHARIA", "DE IA", "", "next")]
     xs = [82 + i * 127 for i in range(len(nodes))]
     cur = 3
@@ -611,7 +611,7 @@ def mapa():
     b.append(txt(28, 268, "System Design & Arquitetura: de monólitos para integrações robustas e microsserviços.", fill="#ddd", size=14))
     b.append(txt(28, 292, "Engenharia de IA: integração de LLMs (como o Gemini) em aplicações AI-first.", fill="#ddd", size=14))
     out = header("MAPA DA JORNADA") + window(0, 30, W, h - 30) + "".join(b)
-    save("mapa.svg", svg(h, out, ROBOT_CSS + "".join(css), "Mapa da jornada: Robótica STEM, Técnico em ADS no SENAI, Jovem Aprendiz de TI, Estágio na SoluCX (atual), System Design e Engenharia de IA"))
+    save("mapa.svg", svg(h, out, ROBOT_CSS + "".join(css), "Mapa da jornada: Robótica STEM, Técnico em ADS no SENAI, Jovem Aprendiz de TI, Analista de Suporte Técnico na SoluCX (atual), System Design e Engenharia de IA"))
 
 
 # ---------------------------------------------------------------- 10. continue
@@ -624,10 +624,10 @@ def cont():
         css.append(f"@keyframes n{n}{{0%,{a}%{{opacity:0}}{a + .01}%,{z}%{{opacity:1}}{z + .01}%,100%{{opacity:0}}}}")
         b.append(f'<g style="opacity:0;animation:n{n} 10s steps(1) infinite">{ptext(str(9 - n), W / 2, 106, 3, fill="#888", anchor="middle")}</g>')
     b.append(txt(W / 2, 160, "Vamos construir algo juntos?", fill="#fff", size=16, anchor="middle"))
-    b.append(txt(W / 2, 184, "Buscando oportunidades como Desenvolvedor Júnior.", fill="#ccc", size=13, anchor="middle"))
-    b.append(txt(W / 2, 204, "Arquitetura de software, automação ou uma nova oportunidade profissional:", fill="#888", size=13, anchor="middle"))
+    b.append(txt(W / 2, 184, "Sempre aberto a trocar ideias sobre desenvolvimento, automação e IA.", fill="#ccc", size=13, anchor="middle"))
+    b.append(txt(W / 2, 204, "Um projeto, uma automação ou só uma boa conversa sobre tecnologia:", fill="#888", size=13, anchor="middle"))
     b.append(txt(W / 2, 222, "minha caixa de entrada está aberta.", fill="#888", size=13, anchor="middle"))
-    save("continue.svg", svg(h, "".join(b), "".join(css), "Continue? Vamos construir algo juntos? Buscando oportunidades como Desenvolvedor Júnior"))
+    save("continue.svg", svg(h, "".join(b), "".join(css), "Continue? Vamos construir algo juntos? Sempre aberto a trocar ideias sobre desenvolvimento, automação e IA"))
 
 
 # ---------------------------------------------------------------- 11. rodapé
