@@ -576,11 +576,12 @@ def certificados():
 
 # ---------------------------------------------------------------- 9. mapa da jornada
 def mapa():
-    nodes = [("ROBÓTICA", "STEM", "2022-23", "done"), ("TÉCNICO", "ADS", "SENAI · 2024-25", "done"),
-             ("JOVEM", "APRENDIZ", "TI · 2024-25", "done"), ("ANALISTA", "SOLUCX", "ATUAL", "now"),
+    nodes = [("ROBÓTICA", "STEM", "2022-23", "done"), ("TÉCNICO", "ADS", "2024-25", "done"),
+             ("JOVEM", "APRENDIZ", "2024-25", "done"), ("ESTÁGIO", "SOLUCX", "2026", "done"),
+             ("ANALISTA", "SOLUCX", "ATUAL", "now"),
              ("SYSTEM", "DESIGN", "", "next"), ("ENGENHARIA", "DE IA", "", "next")]
-    xs = [82 + i * 127 for i in range(len(nodes))]
-    cur = 3
+    xs = [75 + i * 106 for i in range(len(nodes))]
+    cur = 4
     py = 110
     h = 320
     b = [f'<line x1="{xs[0]}" y1="{py}" x2="{xs[cur]}" y2="{py}" stroke="#fff" stroke-width="4"/>',
@@ -611,7 +612,7 @@ def mapa():
     b.append(txt(28, 268, "System Design & Arquitetura: de monólitos para integrações robustas e microsserviços.", fill="#ddd", size=14))
     b.append(txt(28, 292, "Engenharia de IA: integração de LLMs (como o Gemini) em aplicações AI-first.", fill="#ddd", size=14))
     out = header("MAPA DA JORNADA") + window(0, 30, W, h - 30) + "".join(b)
-    save("mapa.svg", svg(h, out, ROBOT_CSS + "".join(css), "Mapa da jornada: Robótica STEM, Técnico em ADS no SENAI, Jovem Aprendiz de TI, Analista de Suporte Técnico na SoluCX (atual), System Design e Engenharia de IA"))
+    save("mapa.svg", svg(h, out, ROBOT_CSS + "".join(css), "Mapa da jornada: Robótica STEM, Técnico em ADS no SENAI, Jovem Aprendiz de TI, Estágio na SoluCX, Analista de Suporte Técnico na SoluCX (atual), System Design e Engenharia de IA"))
 
 
 # ---------------------------------------------------------------- 10. continue
